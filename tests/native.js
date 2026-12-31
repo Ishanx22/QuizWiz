@@ -122,19 +122,6 @@ try {
 		article.length,
 		expected.length,
 	);
-	await click("Side panel");
-	await until(() =>
-		w.evaluate(async () =>
-			(await chrome.runtime.getContexts({})).some(
-				(t) => t.contextType === "SIDE_PANEL",
-			),
-		),
-	);
-	const panel = await attach(
-		(await until(() => target("/dashboard.html"))).targetId,
-	);
-	await until(() => panel("!!document.querySelector('header')"));
-	console.log("Side panel rendered");
 	if (!live) {
 		await w.evaluate(async () => {
 			await chrome.storage.session.set({ key: "mock-only" });
@@ -185,6 +172,22 @@ try {
 				ok: true,
 			});
 		}
+	}
+	// Opening Chrome's panel can dismiss the toolbar popup on Linux.
+	await click("Side panel");
+	await until(() =>
+		w.evaluate(async () =>
+			(await chrome.runtime.getContexts({})).some(
+				(t) => t.contextType === "SIDE_PANEL",
+			),
+		),
+	);
+	const panel = await attach(
+		(await until(() => target("/dashboard.html"))).targetId,
+	);
+	await until(() => panel("!!document.querySelector('header')"));
+	console.log("Side panel rendered");
+	if (!live) {
 		await panel(
 			"[...document.querySelectorAll('button')].find(b=>b.textContent==='Library').click()",
 		);
