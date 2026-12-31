@@ -26,7 +26,7 @@ jobs:
           "$RUNNER_TEMP/gitleaks" dir --redact --max-archive-depth=2 "$RUNNER_TEMP/current"
       - run: npx playwright install --with-deps chromium
       - run: npm run e2e
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7.0.2
         with:
           name: QuizWiz
           path: QuizWiz.zip
