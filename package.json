@@ -1,0 +1,28 @@
+{
+  "name": "quizwiz",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc && node scripts/build.js",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "lint": "biome lint src tests scripts",
+    "format": "biome format --write src tests scripts",
+    "check": "npm run lint && biome format src tests scripts && npm run build && npm test",
+    "e2e": "node tests/native.js && node tests/interruption.js && node tests/browser.js && node tests/site.js",
+    "bench": "node --import tsx scripts/bench.ts"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.12",
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^22.20.8",
+    "esbuild": "^0.28.2",
+    "fake-indexeddb": "^6.2.9",
+    "gifenc": "^1.0.3",
+    "idb": "^8.0.4",
+    "playwright": "^1.66.1",
+    "sharp": "^0.35.6",
+    "tsx": "^4.23.18",
+    "typescript": "^5.9.3",
+    "zod": "^4.6.7"
+  }
+}

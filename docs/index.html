@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Try QuizWiz, a Chrome extension that turns web reading into short quizzes, offline practice and scheduled review.">
+<title>QuizWiz · Remember what you read</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="site.css">
+<script defer src="demo.js"></script>
+</head>
+<body>
+<header><a class="brand" href="./"><span>✦</span> QuizWiz</a><nav><a href="#practice">Try it</a><a href="#install">Install</a><a href="https://github.com/Ishanx22/QuizWiz">GitHub ↗</a></nav></header>
+<main>
+<section class="hero">
+<div><div class="eyebrow">CHROME EXTENSION &nbsp; / &nbsp; LOCAL-FIRST</div>
+<h1>Remember<br>what you <em>read.</em></h1>
+<p>Turn an article into a short quiz. Find the gaps in your understanding, then revisit them with spaced repetition.</p>
+<div class="actions"><a class="button" href="#practice">Try three questions ↓</a><a href="https://github.com/Ishanx22/QuizWiz/releases/latest/download/QuizWiz.zip" download>Download ZIP ↗</a></div></div>
+<div class="orbit"><span>✦</span><img src="pip.svg" alt="Pip, a floating wizard with a star wand"><span>✧</span></div>
+</section>
+<section id="practice">
+<div class="intro"><div class="eyebrow">INTERACTIVE SAMPLE</div><h2>A tour of <br>the Moon</h2><p>Try a practice round right here. These three questions are prewritten. No sign-in, AI request or installation required.</p><p class="small">Your score stays on this page. The Chrome extension saves your progress between sessions.</p></div>
+<article><div class="score"><strong id="counter"></strong><b id="xp"></b></div><progress value="0" max="3" aria-label="Questions answered"></progress><div id="quiz"></div><div role="status" id="feedback"></div></article>
+</section>
+<section class="product">
+<div class="eyebrow">INSIDE THE EXTENSION</div><h2>From a reading list to a review plan.</h2>
+<div class="gallery"><div><h3>01 &nbsp; Choose your source</h3><p>Preview a selection or article, edit the excerpt and choose a difficulty. Only generation needs a Gemini key and internet access.</p>
+<h3>02 &nbsp; Practice offline</h3><p>Open your library in a side panel. Try timed questions, read explanations and bookmark tricky concepts.</p>
+<h3>03 &nbsp; Return when it matters</h3><p>Review tomorrow, then in six days after another successful recall. A miss resets the interval. Your weakest topic guides the next session.</p></div>
+<figure><img src="dashboard.png" alt="QuizWiz dashboard showing 22 XP, daily progress and one missed question"><figcaption>Extension screenshot · Sample study activity</figcaption></figure></div>
+<div class="shots"><a href="feedback.png"><img src="feedback.png" alt="Explanation after a correct answer"></a><a href="progress.png"><img src="progress.png" alt="Study progress and topic accuracy"></a><a href="dark.png"><img src="dark.png" alt="Dark mode dashboard"></a></div>
+</section>
+<section id="install"><div><div class="eyebrow">INSTALL LOCALLY</div><h2>Bring Pip to Chrome.</h2><a class="button" href="https://github.com/Ishanx22/QuizWiz/releases/latest/download/QuizWiz.zip" download>Download QuizWiz.zip ↓</a></div>
+<ol><li>Download and extract the ZIP.</li><li>Open <code>chrome://extensions</code> in Chrome 116+ and enable <strong>Developer mode</strong>.</li><li>Select <strong>Load unpacked</strong> and choose the extracted folder containing manifest.json.</li><li>Open QuizWiz → Dashboard for a free sample. For new AI quizzes, enter your own Gemini key.</li></ol></section>
+</main>
+<footer><strong>✦ QuizWiz</strong><a href="privacy.html">Privacy</a><a href="https://github.com/Ishanx22/QuizWiz/blob/main/docs/engineering.md">Engineering notes ↗</a></footer>
+</body></html>

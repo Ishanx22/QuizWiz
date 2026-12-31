@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.zip
+.DS_Store
+.env*
+.playwright/
+# Local study experiments and archived artwork
+/javascript/
+/project[123].png
+/*px.png
